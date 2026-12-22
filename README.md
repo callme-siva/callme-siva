@@ -13,6 +13,7 @@ I now build AI tools for the problems I know from real delivery work: forecastin
 | If you want to see | Look at |
 |---|---|
 | How I bring Agile and AI together | [agile-mcp-server](https://github.com/callme-siva/agile-mcp-server) |
+| How I build AI that shows its sources | [rag-regulated-docs](https://github.com/callme-siva/rag-regulated-docs) |
 | How I automate business processes | [n8n-knowledge](https://github.com/callme-siva/n8n-knowledge) |
 | How I explain complex AI topics | [RAG Engineering Hub](https://rag.moatlab.in) |
 
@@ -30,6 +31,7 @@ I now build AI tools for the problems I know from real delivery work: forecastin
 
 This is the direction I am growing in: working close to the user, from the real problem to a system that runs. In the industry this is often called forward deployed engineering.
 
+- **[rag-regulated-docs](https://github.com/callme-siva/rag-regulated-docs)**: answers questions about policies, laws and contracts with exact citations, using the version in force on the date you ask about. It refuses when the evidence is weak, and runs on a laptop.
 - **[Siva-News-RAG-Daily](https://github.com/callme-siva/Siva-News-RAG-Daily)**: collects daily news and answers questions with numbered sources. It works without an API key.
 - **[PaperPulse_AI](https://github.com/callme-siva/PaperPulse_AI)**: several AI agents review and debate research papers from arXiv.
 
