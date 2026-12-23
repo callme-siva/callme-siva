@@ -14,6 +14,7 @@ I now build AI tools for the problems I know from real delivery work: forecastin
 |---|---|
 | How I bring Agile and AI together | [agile-mcp-server](https://github.com/callme-siva/agile-mcp-server) |
 | How I make delivery health visible | [delivery-health-dashboard](https://github.com/callme-siva/delivery-health-dashboard) |
+| How I keep AI agents under control | [scrum-delivery-agent](https://github.com/callme-siva/scrum-delivery-agent) |
 | How I build AI that shows its sources | [rag-regulated-docs](https://github.com/callme-siva/rag-regulated-docs) |
 | How I automate business processes | [n8n-knowledge](https://github.com/callme-siva/n8n-knowledge) |
 | How I explain complex AI topics | [RAG Engineering Hub](https://rag.moatlab.in) |
@@ -24,6 +25,7 @@ I now build AI tools for the problems I know from real delivery work: forecastin
 
 - **[agile-mcp-server](https://github.com/callme-siva/agile-mcp-server)**: gives AI assistants such as Claude and Cursor reliable delivery metrics. Forecasts, flow, story readiness and DORA come from tested code, not from the AI's own maths.
 - **[delivery-health-dashboard](https://github.com/callme-siva/delivery-health-dashboard)**: shows flow, forecasts and team health across several teams. It reads Jira or Azure DevOps CSV files and calculates the metrics in your browser.
+- **[scrum-delivery-agent](https://github.com/callme-siva/scrum-delivery-agent)**: prepares a daily risk brief for a Scrum Master. Code finds the risks and checks the draft, AI writes it, and a person decides on every item.
 
 ### Automation
 
